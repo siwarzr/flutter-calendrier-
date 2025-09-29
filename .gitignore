@@ -20,6 +20,17 @@ migrate_working_dir/
 # VS Code which you may wish to be included in version control, so this line
 # is commented out by default.
 #.vscode/
+# VS Code (optionnel, si tu veux pas garder les paramètres perso)
+.vscode/
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Fichiers d'environnement
+.env
 
 # Flutter/Dart/Pub related
 **/doc/api/
